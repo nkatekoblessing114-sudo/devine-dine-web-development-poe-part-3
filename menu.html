@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | DEVINE DINE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Optimize loading speed -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css" media="all">
+<script defer src="script.js"></script>
+  <style>
+    /* 🔍 Search Bar Section */
+    .search-section {
+      background-color: #f8f8f8;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    .search-section .container {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .search-section input[type="text"] {
+      width: 60%;
+      max-width: 500px;
+      padding: 12px 18px;
+      border: 2px solid #ccc;
+      border-radius: 30px;
+      font-size: 16px;
+      color: #333;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    .search-section input[type="text"]:focus {
+      border-color: #d4a373;
+      box-shadow: 0 0 8px rgba(212, 163, 115, 0.5);
+    }
+
+    .search-section button {
+      background-color: #d4a373;
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      width: 48px;
+      height: 48px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+
+    .search-section button i {
+      font-size: 18px;
+    }
+
+    .search-section button:hover {
+      background-color: #b67a43;
+      transform: scale(1.05);
+    }
+
+    /* 📱 Responsive design */
+    @media (max-width: 768px) {
+      .search-section input[type="text"] {
+        width: 75%;
+      }
+
+      .search-section button {
+        width: 44px;
+        height: 44px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <img src="https://cdn-icons-png.flaticon.com/512/599/599995.png" 
+             alt="Restaurant Logo" style="width:40px; height:40px; vertical-align:middle; margin-right:8px;">
+        DEVINE <span>DINE</span>
+      </a>
+      <button class="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="reservation.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="Sign Up.html">Login / Sign Up</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1920&q=80');">
+    <div class="container hero-content">
+      <h1>Our Menu</h1>
+      <p>Experience the taste of South Africa with our seasonal offerings</p>
+    </div>
+  </section>
+
+  <!-- 🔍 SEARCH BAR SECTION -->
+  <section class="search-section">
+    <div class="container">
+      <input type="text" id="searchBar" placeholder="Search our menu..." onkeyup="searchMenu()">
+      <button type="button"><i class="fas fa-search"></i></button>
+    </div>
+  </section>
+
+  <section class="menu">
+    <div class="container">
+      <h2 class="text-center">Our Culinary Offerings</h2>
+
+      <div class="menu-items" id="menuItems">
+        <div class="menu-item">
+          <h3>Bobotie Spring Rolls</h3>
+          <p>Crispy pastry filled with spiced minced meat, served with apricot chutney</p>
+          <div class="menu-item-price">R95</div>
+        </div>
+        <div class="menu-item">
+          <h3>Cape Malay Seafood Curry</h3>
+          <p>Line fish, prawns and calamari in a fragrant coconut curry sauce</p>
+          <div class="menu-item-price">R165</div>
+        </div>
+        <div class="menu-item">
+          <h3>Braised Karoo Lamb</h3>
+          <p>Slow-cooked lamb shank with root vegetables and red wine jus</p>
+          <div class="menu-item-price">R245</div>
+        </div>
+        <div class="menu-item">
+          <h3>Springbok Carpaccio</h3>
+          <p>Thinly sliced springbok with truffle oil, wild rocket and parmesan</p>
+          <div class="menu-item-price">R120</div>
+        </div>
+        <div class="menu-item">
+          <h3>West Coast Mussels</h3>
+          <p>Fresh mussels in a white wine, garlic and cream sauce</p>
+          <div class="menu-item-price">R135</div>
+        </div>
+        <div class="menu-item">
+          <h3>Vegetable Samosas</h3>
+          <p>Spiced vegetable filled pastries with mango atchar</p>
+          <div class="menu-item-price">R85</div>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top: 40px;">
+        <p>Our menu changes seasonally to feature the freshest local ingredients</p>
+        <p>Please inform us of any dietary restrictions or allergies</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="copyright">
+        <p>&copy; 2025 DEVINE DINE. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 🔎 Search functionality
+    function searchMenu() {
+      const input = document.getElementById('searchBar').value.toLowerCase();
+      const menuItems = document.querySelectorAll('.menu-item');
+
+      menuItems.forEach(item => {
+        const title = item.querySelector('h3').textContent.toLowerCase();
+        const desc = item.querySelector('p').textContent.toLowerCase();
+        if (title.includes(input) || desc.includes(input)) {
+          item.style.display = "block";
+        } else {
+          item.style.display = "none";
+        }
+      });
+    }
+  </script>
+</body>
+</html>

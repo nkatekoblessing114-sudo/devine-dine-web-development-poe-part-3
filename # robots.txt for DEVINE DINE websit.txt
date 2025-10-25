@@ -1,0 +1,8 @@
+# robots.txt for DEVINE DINE website
+User-agent: *
+Allow: /
+
+# Disallow admin or backend areas
+Disallow: /admin/
+Disallow: /private/
+Sitemap: https://www.devinedine.co.za/sitemap.xml
